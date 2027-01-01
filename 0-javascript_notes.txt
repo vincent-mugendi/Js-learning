@@ -241,6 +241,7 @@ Example:
 	console.log(numbers[0]) //to get the first element of the array
 
 
+
 MODIFYING ARRAYS
 ===================
 Use index to modify arrays
